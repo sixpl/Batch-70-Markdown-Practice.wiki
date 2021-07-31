@@ -1,1 +1,23 @@
-Welcome to the Batch-70-Markdown-Practice wiki!
+# Markdown Syntax Classroom Practice
+
+In this section, we are going to learn the following:
+
+* Creating a Table
+* Uploading an Image
+* Creating Link
+* Adding a Table of Contents
+
+## Create a Table
+
+| Enrolment ID | Student Name | Marks | Grade |
+---|---|---|---
+| 1 | Pranita | 75 | A |
+| 2 | Heena | 80 | A1 |
+| 3 | Srijita | 78 | A2 |
+
+## Upload an Image
+
+
+
+
+
