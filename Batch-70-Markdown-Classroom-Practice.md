@@ -20,6 +20,17 @@ In this section, we are going to learn the following:
 ![Are You ready Text Image](https://github.com/sixpl/Batch-70-Markdown-Practice/blob/main/Are-you-ready-ThinkstockPhotos-476520116.png)
 
 
+## Crete a Link
+
+To know more click on the following link:
+
+[Content Writing Course](https://ect.co.in/content-writing-courses/)
+
+[Click here to contact me](mailto:saket@ect.co.in)
+
+
+
+
 
 
 
