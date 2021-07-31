@@ -2,6 +2,12 @@
 
 [Markdown Syntax Classroom Practice](#Markdown-Syntax-Classroom-Practice)
 
+[Create a Table](#Create-a-Table)
+
+[Upload an Image](#Upload-an-Image)
+
+[Crete a Link](#Crete-a-Link)
+
 
 
 
