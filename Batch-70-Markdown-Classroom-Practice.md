@@ -17,6 +17,8 @@ In this section, we are going to learn the following:
 
 ## Upload an Image
 
+![Are You ready Text Image](https://github.com/sixpl/Batch-70-Markdown-Practice/blob/main/Are-you-ready-ThinkstockPhotos-476520116.png)
+
 
 
 
