@@ -1,3 +1,10 @@
+# Table of Content
+
+[Markdown Syntax Classroom Practice](#Markdown-Syntax-Classroom-Practice)
+
+
+
+
 # Markdown Syntax Classroom Practice
 
 In this section, we are going to learn the following:
